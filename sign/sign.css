@@ -43,3 +43,11 @@ button:focus-visible{outline:3px solid #ffb92e;outline-offset:3px}
 @media (max-width:600px){main.card{padding:20px 16px;border-radius:16px;margin:4px 8px 32px}.schedule{grid-template-columns:1fr}.schedule dt{padding-bottom:0;border-bottom:0}.schedule dd{padding-top:3px}h1{font-size:24px}}
 .loading{max-width:860px;margin:40px auto;padding:0 16px;color:var(--muted)}
 .banner{margin-bottom:24px}.doc-title{font-size:30px;margin:0 0 12px}
+.form-step{font-size:15px;margin:14px 0 0;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.field{display:grid;gap:6px}
+form.sign .field input,form.sign select{font:inherit;font-size:16px;padding:11px 13px;border:1px solid #cfc7e3;border-radius:10px;width:100%;background:#fff;color:var(--ink)}
+form.sign .field input:focus,form.sign select:focus{outline:3px solid #ffb92e;outline-offset:2px}
+.choice{display:grid;gap:8px}
+.row3{display:grid;grid-template-columns:2fr 1.4fr 1fr;gap:10px}
+.field[hidden]{display:none}
+@media (max-width:600px){.row3{grid-template-columns:1fr 1fr}.row3 .field:first-child{grid-column:1/-1}}
