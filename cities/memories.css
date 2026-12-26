@@ -1,0 +1,18 @@
+.memory-capture { display: grid; gap: 14px; min-width: 0; }
+.memory-pickers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5em), 1fr)); gap: 10px; }
+.memory-picker { position: relative; display: grid; place-items: center; min-height: 58px; padding: 14px 8px; border: 2px solid #a58df2; border-radius: 16px; color: #5030bd; background: #f7f3ff; font-weight: 800; text-align: center; line-height: 1.35; overflow: hidden; }
+.memory-picker input { position: absolute; opacity: 0; font-size: 0; width: 100%; height: 100%; inset: 0; cursor: pointer; }
+.memory-picker:focus-within { outline: 3px solid #080936; outline-offset: 3px; }
+.memory-edit { display: grid; gap: 12px; }
+.memory-edit[hidden], .memory-capture [hidden] { display: none !important; }
+.memory-edit .photo-preview { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 1; object-fit: contain; border-radius: 14px; background: #ebe4f5; }
+.memory-crop-controls { display: grid; gap: 4px; }
+.memory-crop-controls label { display: grid; gap: 2px; color: #34365f; font-weight: 700; }
+.memory-crop-controls input[type=range] { width: 100%; min-height: 44px; accent-color: #6d38f5; padding: 0; }
+.memory-photo-actions { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.memory-photo-actions button { min-height: 44px; }
+.memory-draft-status { margin: 0; }
+.polaroid.memory-polaroid { display: block; padding: 0; aspect-ratio: 960/1160; width: 100%; max-width: 340px; background: #fffdf1; overflow: hidden; }
+.memory-polaroid > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.memory-card-loading { display: grid; place-content: center; min-height: 100%; padding: 32px; color: #080936; background: #fffdf1; font-weight: 800; text-align: center; }
+.memory-card-loading span { font-weight: 500; font-size: .85em; margin-top: 8px; }
